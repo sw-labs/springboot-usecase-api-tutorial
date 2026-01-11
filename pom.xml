@@ -11,6 +11,7 @@
 
     <modules>
         <module>trayectos</module>
+		<module>trayectos-completo</module>
     </modules>
 
 
